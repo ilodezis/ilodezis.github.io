@@ -1,0 +1,9 @@
+# ilodezis GitHub Pages
+
+> Index of open-source project documentation sites hosted under ilodezis.github.io.
+
+## Projects
+
+- [gramcp](https://ilodezis.github.io/gramcp/): Self-hosted multi-account Telegram MCP server in Rust with 68 MTProto tools, embedded /settings web UI, OAuth 2.1, and prompt-injection guardrails.
+- [gramcp llms.txt](https://ilodezis.github.io/gramcp/llms.txt): Full structured documentation index for AI agents.
+- [GitHub Profile](https://github.com/ilodezis): Open-source repositories and releases.
